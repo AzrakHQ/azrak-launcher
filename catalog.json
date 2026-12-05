@@ -1,0 +1,25 @@
+{
+  "refreshed_at": "2026-12-05T12:18:52.489Z",
+  "files": {
+    "ps5-topics.json": {
+      "sha256": "07a80e632a00082058245e1787f484e9360cb4237f9cf53338079eb51302142c",
+      "bytes": 3324593,
+      "topics": 854
+    },
+    "ps4-topics.json": {
+      "sha256": "d3a0d1077da5900c2e4c5a80a17c387106bafd2e9d49e577ac53462a91f9d7f5",
+      "bytes": 10652762,
+      "topics": 3465
+    },
+    "linux-topics.json": {
+      "sha256": "bf8ad1765b923cc332625e24c5749ff66ebfd3c62253d085bf7efebdbdb67c72",
+      "bytes": 14419517,
+      "topics": 2697
+    },
+    "wine-topics.json": {
+      "sha256": "04ac48b6c339b5bce02df74ac0c62b5b14a2c3e915f82c93c56a63b335ff3b6c",
+      "bytes": 7311635,
+      "topics": 1356
+    }
+  }
+}
